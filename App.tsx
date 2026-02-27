@@ -1,45 +1,53 @@
 /**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
+ * E-Commerce React Native App
  * @format
  */
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
-import {
-  SafeAreaProvider,
-  useSafeAreaInsets,
-} from 'react-native-safe-area-context';
+import React, {useEffect, useState} from 'react';
+import {NavigationContainer} from '@react-navigation/native';
+import {SafeAreaProvider} from 'react-native-safe-area-context';
+import {StatusBar, View, ActivityIndicator} from 'react-native';
+import {GestureHandlerRootView} from 'react-native-gesture-handler';
+import {PaperProvider} from 'react-native-paper';
 
-function App() {
-  const isDarkMode = useColorScheme() === 'dark';
+import {AuthNavigator, AppNavigator} from './src/navigation/AppNavigator';
+import {useAuthStore} from './src/stores/authStore';
+import {useCartStore} from './src/stores/cartStore';
+
+function App(): React.JSX.Element {
+  const {isAuthenticated, isFirstTimeUser, loadStoredAuth} = useAuthStore();
+  const {loadStoredCart} = useCartStore();
+  const [isReady, setIsReady] = useState(false);
+
+  useEffect(() => {
+    const initializeApp = async () => {
+      await Promise.all([loadStoredAuth(), loadStoredCart()]);
+      setIsReady(true);
+    };
+
+    initializeApp();
+  }, []);
+
+  if (!isReady) {
+    return (
+      <View style={{flex: 1, justifyContent: 'center', alignItems: 'center'}}>
+        <ActivityIndicator size="large" color="#007AFF" />
+      </View>
+    );
+  }
 
   return (
-    <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
-    </SafeAreaProvider>
+    <GestureHandlerRootView style={{flex: 1}}>
+      <PaperProvider>
+        <SafeAreaProvider>
+          <NavigationContainer>
+            <StatusBar barStyle="dark-content" backgroundColor="#fff" />
+            {isAuthenticated ? <AppNavigator /> : <AuthNavigator />}
+          </NavigationContainer>
+        </SafeAreaProvider>
+      </PaperProvider>
+    </GestureHandlerRootView>
   );
 }
-
-function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
-
-  return (
-    <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
-    </View>
-  );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
 
 export default App;

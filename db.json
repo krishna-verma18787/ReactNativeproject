@@ -1,0 +1,411 @@
+{
+  "products": [
+    {
+      "id": "p_1001",
+      "title": "Classic Tee",
+      "description": "Super-soft cotton tee with a relaxed fit. Perfect for everyday wear.",
+      "price": 19.99,
+      "currency": "INR",
+      "thumbnail": "https://picsum.photos/200/300?random=1",
+      "images": [
+        "https://picsum.photos/200/300?random=11",
+        "https://picsum.photos/200/300?random=12"
+      ],
+      "rating": 4.4,
+      "reviewsCount": 87,
+      "category": "apparel",
+      "brand": "Acme",
+      "stock": 42,
+      "options": {
+        "colors": [
+          "black",
+          "white",
+          "navy"
+        ],
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    {
+      "id": "p_1002",
+      "title": "Denim Jeans",
+      "description": "Classic straight-fit jeans made from premium denim. Comfortable and durable.",
+      "price": 49.99,
+      "currency": "INR",
+      "thumbnail": "https://picsum.photos/200/300?random=2",
+      "images": [
+        "https://picsum.photos/200/300?random=41",
+        "https://picsum.photos/200/300?random=42"
+      ],
+      "rating": 4.6,
+      "reviewsCount": 145,
+      "category": "apparel",
+      "brand": "DenimCo",
+      "stock": 28,
+      "options": {
+        "colors": [
+          "blue",
+          "black"
+        ],
+        "sizes": [
+          "28",
+          "30",
+          "32",
+          "34",
+          "36"
+        ]
+      }
+    },
+    {
+      "id": "p_1003",
+      "title": "Running Shoes",
+      "description": "Lightweight running shoes with excellent cushioning. Designed for maximum comfort.",
+      "price": 79.99,
+      "currency": "INR",
+      "thumbnail": "https://picsum.photos/200/300?random=69",
+      "images": [
+        "https://picsum.photos/200/300?random=71",
+        "https://picsum.photos/200/300?random=72",
+        "https://picsum.photos/200/300?random=73"
+      ],
+      "rating": 4.8,
+      "reviewsCount": 203,
+      "category": "shoes",
+      "brand": "SpeedFit",
+      "stock": 35,
+      "options": {
+        "colors": [
+          "white",
+          "black",
+          "blue"
+        ],
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      }
+    },
+    {
+      "id": "p_1004",
+      "title": "Leather Wallet",
+      "description": "Premium leather wallet with multiple card slots. Elegant and functional.",
+      "price": 29.99,
+      "currency": "INR",
+      "thumbnail": "https://picsum.photos/200/300?random=101",
+      "images": [
+        "https://picsum.photos/200/300?random=103",
+        "https://picsum.photos/200/300?random=104"
+      ],
+      "rating": 4.5,
+      "reviewsCount": 92,
+      "category": "accessories",
+      "brand": "LeatherCraft",
+      "stock": 56,
+      "options": {
+        "colors": [
+          "brown",
+          "black"
+        ],
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    {
+      "id": "p_1005",
+      "title": "Sport Watch",
+      "description": "Digital sport watch with multiple features. Water-resistant and durable.",
+      "price": 89.99,
+      "currency": "INR",
+      "thumbnail": "https://picsum.photos/200/300?random=127",
+      "images": [
+        "https://picsum.photos/200/300?random=129",
+        "https://picsum.photos/200/300?random=130"
+      ],
+      "rating": 4.7,
+      "reviewsCount": 168,
+      "category": "accessories",
+      "brand": "TimeTech",
+      "stock": 22,
+      "options": {
+        "colors": [
+          "black",
+          "silver"
+        ],
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    {
+      "id": "p_1006",
+      "title": "Canvas Sneakers",
+      "description": "Casual canvas sneakers perfect for everyday wear. Lightweight and breathable.",
+      "price": 39.99,
+      "currency": "INR",
+      "thumbnail": "https://picsum.photos/200/300?random=153",
+      "images": [
+        "https://picsum.photos/200/300?random=155",
+        "https://picsum.photos/200/300?random=156"
+      ],
+      "rating": 4.3,
+      "reviewsCount": 134,
+      "category": "shoes",
+      "brand": "UrbanStep",
+      "stock": 47,
+      "options": {
+        "colors": [
+          "white",
+          "navy",
+          "red"
+        ],
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      }
+    },
+    {
+      "id": "p_1007",
+      "title": "Cotton Hoodie",
+      "description": "Comfortable cotton hoodie with front pocket. Perfect for casual outings.",
+      "price": 44.99,
+      "currency": "INR",
+      "thumbnail": "https://via.placeholder.com/150/FFFFD2/000000?text=Hoodie",
+      "images": [
+        "https://via.placeholder.com/400/FFFFD2/000000?text=Hoodie+1",
+        "https://via.placeholder.com/400/FFFFD2/000000?text=Hoodie+2"
+      ],
+      "rating": 4.6,
+      "reviewsCount": 112,
+      "category": "apparel",
+      "brand": "ComfyWear",
+      "stock": 33,
+      "options": {
+        "colors": [
+          "gray",
+          "black",
+          "navy"
+        ],
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    },
+    {
+      "id": "p_1008",
+      "title": "Sunglasses",
+      "description": "UV protection sunglasses with polarized lenses. Stylish and protective.",
+      "price": 34.99,
+      "currency": "INR",
+      "thumbnail": "https://picsum.photos/200/300?random=215",
+      "images": [
+        "https://picsum.photos/200/300?random=217",
+        "https://picsum.photos/200/300?random=218"
+      ],
+      "rating": 4.4,
+      "reviewsCount": 78,
+      "category": "accessories",
+      "brand": "SunShield",
+      "stock": 61,
+      "options": {
+        "colors": [
+          "black",
+          "brown",
+          "silver"
+        ],
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    {
+      "id": "p_1009",
+      "title": "Formal Shirt",
+      "description": "Premium formal shirt for business and special occasions. Wrinkle-free fabric.",
+      "price": 54.99,
+      "currency": "INR",
+      "thumbnail": "https://via.placeholder.com/150/FFD3B6/000000?text=Shirt",
+      "images": [
+        "https://via.placeholder.com/400/FFD3B6/000000?text=Shirt+1",
+        "https://via.placeholder.com/400/FFD3B6/000000?text=Shirt+2"
+      ],
+      "rating": 4.5,
+      "reviewsCount": 96,
+      "category": "apparel",
+      "brand": "EliteWear",
+      "stock": 29,
+      "options": {
+        "colors": [
+          "white",
+          "blue",
+          "black"
+        ],
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    {
+      "id": "p_1010",
+      "title": "Backpack",
+      "description": "Spacious backpack with laptop compartment. Ideal for work and travel.",
+      "price": 59.99,
+      "currency": "INR",
+      "thumbnail": "https://picsum.photos/200/300?random=272",
+      "images": [
+        "https://picsum.photos/200/300?random=274",
+        "https://picsum.photos/200/300?random=275",
+        "https://picsum.photos/200/300?random=276"
+      ],
+      "rating": 4.7,
+      "reviewsCount": 187,
+      "category": "accessories",
+      "brand": "TravelGear",
+      "stock": 38,
+      "options": {
+        "colors": [
+          "black",
+          "navy",
+          "gray"
+        ],
+        "sizes": [
+          "One Size"
+        ]
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "u_1",
+      "email": "sam@example.com",
+      "password": "Passw0rd!",
+      "name": "Sam"
+    },
+    {
+      "id": "u_1770708493615",
+      "email": "krishna18787@gmail.com",
+      "password": "12345678",
+      "name": "Krishna Kumar Verma"
+    },
+    {
+      "id": "u_1770718535703",
+      "email": "krishna@gmail.com",
+      "password": "12345678",
+      "name": "Aayu Verma"
+    },
+    {
+      "id": "u_1770745568363",
+      "email": "krishna1@gmail.com",
+      "password": "12345678",
+      "name": "krishna"
+    },
+    {
+      "id": "u_1770746908396",
+      "email": "krishna2@gmail.com",
+      "password": "123458",
+      "name": "krishna"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_1770794199930",
+      "userId": "u",
+      "status": "processing",
+      "amount": 370.4692,
+      "createdAt": "2026-02-11T07:16:39.930Z",
+      "shippingAddress": {
+        "name": "krishna",
+        "phone": "98239128313",
+        "line1": "sdasdadads",
+        "city": "adadsd",
+        "postalCode": "123123",
+        "country": "IN"
+      },
+      "paymentMethod": "Card",
+      "items": [
+        {
+          "productId": "p_1001",
+          "title": "Classic Tee",
+          "thumbnail": "https://picsum.photos/200/300?random=1",
+          "price": 19.99,
+          "qty": 10
+        },
+        {
+          "productId": "p_1003",
+          "title": "Running Shoes",
+          "thumbnail": "https://picsum.photos/200/300?random=69",
+          "price": 79.99,
+          "qty": 1
+        },
+        {
+          "productId": "p_1010",
+          "title": "Backpack",
+          "thumbnail": "https://picsum.photos/200/300?random=272",
+          "price": 59.99,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "ord_1770794288089",
+      "userId": "u",
+      "status": "processing",
+      "amount": 54.4891,
+      "createdAt": "2026-02-11T07:18:08.089Z",
+      "shippingAddress": {
+        "name": "sdadads",
+        "phone": "675757567567",
+        "line1": "sdfsdfsdf",
+        "city": "dfsfdfsfs",
+        "postalCode": "342343",
+        "country": "IN"
+      },
+      "paymentMethod": "COD",
+      "items": [
+        {
+          "productId": "p_1002",
+          "title": "Denim Jeans",
+          "thumbnail": "https://picsum.photos/200/300?random=2",
+          "price": 49.99,
+          "qty": 1
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "name": "All"
+    },
+    {
+      "id": "apparel",
+      "name": "Apparel"
+    },
+    {
+      "id": "shoes",
+      "name": "Shoes"
+    },
+    {
+      "id": "accessories",
+      "name": "Accessories"
+    }
+  ]
+}
